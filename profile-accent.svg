@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="6" viewBox="0 0 900 6">
+  <defs>
+    <linearGradient id="palette">
+      <stop offset="60%" stop-color="#0D1729"/>
+      <stop offset="60%" stop-color="#268B93"/>
+      <stop offset="85%" stop-color="#268B93"/>
+      <stop offset="85%" stop-color="#64748B"/>
+      <stop offset="95%" stop-color="#64748B"/>
+      <stop offset="95%" stop-color="#F1F5F9"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="6" rx="3" fill="url(#palette)"/>
+</svg>
