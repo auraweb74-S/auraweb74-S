@@ -10,6 +10,8 @@ Initialement spécialisé en PHP/Symfony, je poursuis actuellement ma spécialis
 
 Mon parcours associe développement web, entrepreneuriat et management d'équipe.
 
+[Mon Portfolio](https://steve-saunier.vercel.app)
+
 ## Technical stack
 
 | Domain      | Technologies                                     |
